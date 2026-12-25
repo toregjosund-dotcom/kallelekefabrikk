@@ -1,2 +1,2 @@
 # kallelekefabrikk
-Utforsk en stor leke fabrikk men pass deg, for du er ikke alene! 
+Utforsk en stor lekefabrikk men pass deg, for du er ikke alene! 
